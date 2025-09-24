@@ -1,0 +1,54 @@
+body{
+  background-color: rgb(122, 159, 157);
+}
+
+ *{
+  font-family: "Playfair Display", serif;
+ }
+
+h1{
+  font-family: "Artifika", serif;
+}
+
+
+ /* input custom  */
+.input-custom{
+  height: 50px;
+  width: 300px;
+  border-radius: 10px;
+}
+/* button  */
+
+ .btn1{
+  background-color: rgb(27, 124, 105);
+  border: 2px solid rgb(25, 57, 69);
+  border-radius: 50px;
+  margin: 0px 15px;
+  padding: 20px 30px;
+  transition: 0.5s;
+ }
+ .btn3{
+   background-color: rgb(172, 135, 106);
+  border: 2px solid rgb(186, 48, 32);
+  border-radius: 50px;
+  margin: 0px 15px;
+  padding: 20px 30px;
+  transition: 0.5s;
+ }
+.btn2{
+  background-color: rgb(243, 161, 6);
+  border: 2px solid rgb(231, 90, 43);
+  border-radius: 50px;
+  margin: 0px 15px;
+  padding: 20px 30px;
+  transition: 0.5s;
+}
+ 
+.btn:hover{
+  color: rgb(122, 159, 157);
+  background-color: rgb(192, 204, 204);
+  border: 2px solid rgb(25, 57, 69);
+   transform: scale(1.1);
+}
+
+/* end button  */
